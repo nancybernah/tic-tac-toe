@@ -1,0 +1,14 @@
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\bin\Debug\net9.0\TicTacToe.exe
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\bin\Debug\net9.0\TicTacToe.deps.json
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\bin\Debug\net9.0\TicTacToe.runtimeconfig.json
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\bin\Debug\net9.0\TicTacToe.dll
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\bin\Debug\net9.0\TicTacToe.pdb
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\obj\Debug\net9.0\TicTacToe.GeneratedMSBuildEditorConfig.editorconfig
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\obj\Debug\net9.0\TicTacToe.AssemblyInfoInputs.cache
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\obj\Debug\net9.0\TicTacToe.AssemblyInfo.cs
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\obj\Debug\net9.0\TicTacToe.csproj.CoreCompileInputs.cache
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\obj\Debug\net9.0\TicTacToe.dll
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\obj\Debug\net9.0\refint\TicTacToe.dll
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\obj\Debug\net9.0\TicTacToe.pdb
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\obj\Debug\net9.0\TicTacToe.genruntimeconfig.cache
+C:\csc180\SMU\SPR2025-CSC180\TicTacToe\obj\Debug\net9.0\ref\TicTacToe.dll
